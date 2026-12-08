@@ -84,6 +84,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Array
 |  |
 | ------- |
+| [0134-gas-station](https://github.com/swamy-code/LEET-CODE/tree/master/0134-gas-station) |
 | [0455-assign-cookies](https://github.com/swamy-code/LEET-CODE/tree/master/0455-assign-cookies) |
 | [0605-can-place-flowers](https://github.com/swamy-code/LEET-CODE/tree/master/0605-can-place-flowers) |
 | [0860-lemonade-change](https://github.com/swamy-code/LEET-CODE/tree/master/0860-lemonade-change) |
@@ -103,6 +104,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Greedy
 |  |
 | ------- |
+| [0134-gas-station](https://github.com/swamy-code/LEET-CODE/tree/master/0134-gas-station) |
 | [0455-assign-cookies](https://github.com/swamy-code/LEET-CODE/tree/master/0455-assign-cookies) |
 | [0605-can-place-flowers](https://github.com/swamy-code/LEET-CODE/tree/master/0605-can-place-flowers) |
 | [0860-lemonade-change](https://github.com/swamy-code/LEET-CODE/tree/master/0860-lemonade-change) |
