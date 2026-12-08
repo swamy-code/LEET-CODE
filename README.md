@@ -46,6 +46,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0343-integer-break](https://github.com/swamy-code/LEET-CODE/tree/master/0343-integer-break) |
 | [0509-fibonacci-number](https://github.com/swamy-code/LEET-CODE/tree/master/0509-fibonacci-number) |
+| [1626-best-team-with-no-conflicts](https://github.com/swamy-code/LEET-CODE/tree/master/1626-best-team-with-no-conflicts) |
 ## Recursion
 |  |
 | ------- |
@@ -81,6 +82,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0389-find-the-difference](https://github.com/swamy-code/LEET-CODE/tree/master/0389-find-the-difference) |
 | [0455-assign-cookies](https://github.com/swamy-code/LEET-CODE/tree/master/0455-assign-cookies) |
+| [1626-best-team-with-no-conflicts](https://github.com/swamy-code/LEET-CODE/tree/master/1626-best-team-with-no-conflicts) |
 ## Array
 |  |
 | ------- |
@@ -88,6 +90,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0455-assign-cookies](https://github.com/swamy-code/LEET-CODE/tree/master/0455-assign-cookies) |
 | [0605-can-place-flowers](https://github.com/swamy-code/LEET-CODE/tree/master/0605-can-place-flowers) |
 | [0860-lemonade-change](https://github.com/swamy-code/LEET-CODE/tree/master/0860-lemonade-change) |
+| [1626-best-team-with-no-conflicts](https://github.com/swamy-code/LEET-CODE/tree/master/1626-best-team-with-no-conflicts) |
 | [2057-smallest-index-with-equal-value](https://github.com/swamy-code/LEET-CODE/tree/master/2057-smallest-index-with-equal-value) |
 ## Prime Factorization
 |  |
@@ -112,4 +115,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0455-assign-cookies](https://github.com/swamy-code/LEET-CODE/tree/master/0455-assign-cookies) |
+## Longest Increasing Subsequence
+|  |
+| ------- |
+| [1626-best-team-with-no-conflicts](https://github.com/swamy-code/LEET-CODE/tree/master/1626-best-team-with-no-conflicts) |
 <!---LeetCode Topics End-->
