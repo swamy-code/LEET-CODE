@@ -83,6 +83,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0455-assign-cookies](https://github.com/swamy-code/LEET-CODE/tree/master/0455-assign-cookies) |
+| [0605-can-place-flowers](https://github.com/swamy-code/LEET-CODE/tree/master/0605-can-place-flowers) |
 | [2057-smallest-index-with-equal-value](https://github.com/swamy-code/LEET-CODE/tree/master/2057-smallest-index-with-equal-value) |
 ## Prime Factorization
 |  |
@@ -100,6 +101,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0455-assign-cookies](https://github.com/swamy-code/LEET-CODE/tree/master/0455-assign-cookies) |
+| [0605-can-place-flowers](https://github.com/swamy-code/LEET-CODE/tree/master/0605-can-place-flowers) |
 ## Quicksort
 |  |
 | ------- |
