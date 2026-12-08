@@ -14,6 +14,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0009-palindrome-number](https://github.com/swamy-code/LEET-CODE/tree/master/0009-palindrome-number) |
 | [0231-power-of-two](https://github.com/swamy-code/LEET-CODE/tree/master/0231-power-of-two) |
 | [0258-add-digits](https://github.com/swamy-code/LEET-CODE/tree/master/0258-add-digits) |
+| [0343-integer-break](https://github.com/swamy-code/LEET-CODE/tree/master/0343-integer-break) |
 | [0509-fibonacci-number](https://github.com/swamy-code/LEET-CODE/tree/master/0509-fibonacci-number) |
 | [1518-water-bottles](https://github.com/swamy-code/LEET-CODE/tree/master/1518-water-bottles) |
 | [1688-count-of-matches-in-tournament](https://github.com/swamy-code/LEET-CODE/tree/master/1688-count-of-matches-in-tournament) |
@@ -43,6 +44,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Dynamic Programming
 |  |
 | ------- |
+| [0343-integer-break](https://github.com/swamy-code/LEET-CODE/tree/master/0343-integer-break) |
 | [0509-fibonacci-number](https://github.com/swamy-code/LEET-CODE/tree/master/0509-fibonacci-number) |
 ## Recursion
 |  |
