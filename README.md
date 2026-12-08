@@ -78,9 +78,11 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0389-find-the-difference](https://github.com/swamy-code/LEET-CODE/tree/master/0389-find-the-difference) |
+| [0455-assign-cookies](https://github.com/swamy-code/LEET-CODE/tree/master/0455-assign-cookies) |
 ## Array
 |  |
 | ------- |
+| [0455-assign-cookies](https://github.com/swamy-code/LEET-CODE/tree/master/0455-assign-cookies) |
 | [2057-smallest-index-with-equal-value](https://github.com/swamy-code/LEET-CODE/tree/master/2057-smallest-index-with-equal-value) |
 ## Prime Factorization
 |  |
@@ -90,4 +92,16 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1952-three-divisors](https://github.com/swamy-code/LEET-CODE/tree/master/1952-three-divisors) |
+## Two Pointers
+|  |
+| ------- |
+| [0455-assign-cookies](https://github.com/swamy-code/LEET-CODE/tree/master/0455-assign-cookies) |
+## Greedy
+|  |
+| ------- |
+| [0455-assign-cookies](https://github.com/swamy-code/LEET-CODE/tree/master/0455-assign-cookies) |
+## Quicksort
+|  |
+| ------- |
+| [0455-assign-cookies](https://github.com/swamy-code/LEET-CODE/tree/master/0455-assign-cookies) |
 <!---LeetCode Topics End-->
